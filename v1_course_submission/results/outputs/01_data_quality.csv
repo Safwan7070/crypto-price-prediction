@@ -1,0 +1,6 @@
+Symbol,Name,Rows,Start,End,Missing values,Duplicate dates,Missing days,Zero-volume days,Non-positive prices
+BTC,Bitcoin,2991,2013-04-29,2021-07-06,0,0,0,242,0
+ETH,Ethereum,2160,2015-08-08,2021-07-06,0,0,0,0,0
+LTC,Litecoin,2991,2013-04-29,2021-07-06,0,0,0,242,0
+XRP,XRP,2893,2013-08-05,2021-07-06,0,0,0,144,0
+BNB,Binance Coin,1442,2017-07-26,2021-07-06,0,0,0,0,0
